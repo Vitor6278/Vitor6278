@@ -2,7 +2,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=23&pause=1000&color=2239F7&background=110CFF00&center=true&vCenter=true&width=800&lines=JavaScript;Node.js;Python;PostgreSQL)](https://git.io/typing-svg)
 
-<br>Olá! Meu nome é Vitor, tenho 24 anos e sou estudante em desenvolvimento Back-end. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas e tive o previlégio de ser estudante da Cubos Academy em parceria com o Ifood. 
+<br>Olá! Meu nome é Vitor, tenho 26 anos e sou estudante em desenvolvimento Back-end. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas e tive o previlégio de ser estudante da Cubos Academy em parceria com o Ifood. 
   
   <br>Apaixonado desde muito cedo pela tecnologia, acredito que a tecnologia pode melhorar a vida das pessoas e trazendo mais acessibilidade à todos.</br>
 
